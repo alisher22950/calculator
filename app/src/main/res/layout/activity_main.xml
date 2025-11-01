@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Поле ввода -->
+    <TextView
+        android:id="@+id/tvInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="60sp"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Контейнер с кнопками -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alignmentMode="alignMargins"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:columnOrderPreserved="false"
+        android:layout_gravity="center">
+
+        <!-- Первая строка -->
+        <Button android:id="@+id/btnAC" android:text="AC" style="@style/CalcButtonGray"/>
+        <Button android:id="@+id/btnPlusMinus" android:text="+/-" style="@style/CalcButtonGray"/>
+        <Button android:id="@+id/btnPercent" android:text="%" style="@style/CalcButtonGray"/>
+        <Button android:id="@+id/btnDivide" android:text="÷" style="@style/CalcButtonOrange"/>
+
+        <!-- Вторая строка -->
+        <Button android:id="@+id/btn7" android:text="7" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn8" android:text="8" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn9" android:text="9" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btnMultiply" android:text="×" style="@style/CalcButtonOrange"/>
+
+        <!-- Третья строка -->
+        <Button android:id="@+id/btn4" android:text="4" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn5" android:text="5" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn6" android:text="6" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btnMinus" android:text="−" style="@style/CalcButtonOrange"/>
+
+        <!-- Четвертая строка -->
+        <Button android:id="@+id/btn1" android:text="1" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn2" android:text="2" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btn3" android:text="3" style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btnPlus" android:text="+" style="@style/CalcButtonOrange"/>
+
+        <!-- Пятая строка -->
+        <Button android:id="@+id/btn0" android:text="0"
+            style="@style/CalcButtonDark"
+            android:layout_columnSpan="2"
+            android:layout_width="0dp"
+            android:layout_columnWeight="2"/>
+        <Button android:id="@+id/btnDot" android:text="," style="@style/CalcButtonDark"/>
+        <Button android:id="@+id/btnEqual" android:text="=" style="@style/CalcButtonOrange"/>
+
+    </GridLayout>
+</LinearLayout>
+
+
+
